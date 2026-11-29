@@ -1,0 +1,77 @@
+@charset "UTF-8";
+
+/* ===== Reset ===== */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+ul,
+ol {
+  list-style: none;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+/* ===== Tokens ===== */
+:root {
+  --c-text: #222;
+  --c-sub: #6b6b6b;
+  --c-line: #222;
+  --c-point: #2f6bff;
+  --c-navy: #0f1a3d;
+  --grid: 1440px;
+  --font: "Noto Sans KR", sans-serif;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  font-family: var(--font);
+  font-weight: 400;
+  color: var(--c-text);
+  background: #fff;
+  letter-spacing: -0.01em;
+  line-height: 1.5;
+  word-break: keep-all;
+  overflow-x: hidden;
+}
+
+/* 1920 시안 기준 1440 그리드 */
+.grid {
+  position: relative;
+  width: 100%;
+  max-width: var(--grid);
+  margin: 0 auto;
+}
+
+.blind {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}
