@@ -303,29 +303,62 @@
   background: #ebebeb;
 }
 
+/* 작업물 이미지 : 1174 x 782, 카드(1160) 왼쪽 위 기준 */
 .v2-works__item img {
   position: absolute;
-  top: calc(50% - 0.5px);
-  left: 50%;
-  width: 1106px;
-  height: 737px;
+  top: 0;
+  left: 0;
+  width: 1174px;
+  height: 782px;
   max-width: none;
   object-fit: cover;
-  translate: -50% -50%;
 }
 
 /* =========================================================
-   시안2 — 마무리 (118:356)
+   시안2 — 마무리 (151:114)
+   프로필 섹션과 같은 파스텔·구름 배경 + 카드, 높이 384로 잘림
    ========================================================= */
 .v2-footer {
+  position: relative;
   display: flex;
   align-items: center;
   justify-content: center;
   height: 384px;
+  overflow: hidden;
+  background: #f6f8fb;
+}
+
+/* 카드 배경 : 그리드 기준 x 360 부터 화면 오른쪽 끝까지 */
+.v2-footer__card {
+  position: absolute;
+  top: 24px;
+  left: calc(50% - 360px);
+  right: 0;
+  height: 926px;
   background: #fff;
+  border: 1px solid #e5ebf5;
+  border-radius: 40px 0 0 0;
+  box-shadow: 0 8px 40px rgba(26, 51, 128, 0.06);
+}
+
+/* 배경 질감 (Pastel Universe + Cloud Veil) */
+.v2-footer__bg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 950px;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.v2-footer__bg img {
+  position: absolute;
+  max-width: none;
 }
 
 .v2-footer__headline {
+  position: relative; /* 배경 레이어 위 */
   display: flex;
   align-items: center;
   gap: 6px;
@@ -357,7 +390,8 @@
     column-gap: 40px;
   }
 
-  .v2-profile__card {
+  .v2-profile__card,
+  .v2-footer__card {
     left: clamp(300px, 25vw + 20px, 360px);
   }
 
@@ -424,14 +458,19 @@
   }
 
   .v2-works__item img {
-    width: 95.35%; /* 1106 / 1160 */
-    height: auto;
-    aspect-ratio: 1106 / 737;
+    width: 101.21%; /* 1174 / 1160 */
+    height: 100%;
   }
 
   .v2-footer {
     height: 240px;
     padding: 0 16px;
+  }
+
+  .v2-footer__card {
+    left: 0;
+    top: 0;
+    border-radius: 0;
   }
 
   .v2-footer__headline {
