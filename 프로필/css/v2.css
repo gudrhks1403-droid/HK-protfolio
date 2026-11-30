@@ -325,6 +325,11 @@
   object-fit: cover;
 }
 
+/* 시안3 (162:3742) 카드별 이미지 배치 */
+.v2-works__item:nth-child(1) img { left: -16px; width: 1207px; height: 805px; }
+.v2-works__item:nth-child(2) img { left: -36px; width: 1304px; height: 782px; }
+.v2-works__item:nth-child(3) img { left: 0;     width: 1174px; height: 783px; }
+
 /* =========================================================
    시안2 — 마무리 (151:114)
    프로필 섹션과 같은 파스텔·구름 배경 + 카드, 높이 384로 잘림
@@ -468,10 +473,10 @@
     scroll-snap-align: center;
   }
 
-  .v2-works__item img {
-    width: 101.21%; /* 1174 / 1160 */
-    height: 100%;
-  }
+  /* 시안3 배치를 카드(1160x782) 기준 % 로 환산 */
+  .v2-works__item:nth-child(1) img { left: -1.38%; width: 104.05%; height: 102.94%; }
+  .v2-works__item:nth-child(2) img { left: -3.1%;  width: 112.41%; height: 100%; }
+  .v2-works__item:nth-child(3) img { left: 0;      width: 101.21%; height: 100.13%; }
 
   .v2-footer {
     height: 240px;
