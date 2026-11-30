@@ -301,6 +301,17 @@
   height: 782px;
   overflow: hidden;
   background: #ebebeb;
+  position: relative;
+}
+.back {
+  background-color: rgba(0, 0, 0, 0.5);
+  position: absolute;
+  left: 0; top: 0; right: 0; bottom: 0;
+  display: flex;
+  justify-content: space-between;
+  z-index: 1;
+  align-items: end;
+  
 }
 
 /* 작업물 이미지 : 1174 x 782, 카드(1160) 왼쪽 위 기준 */
